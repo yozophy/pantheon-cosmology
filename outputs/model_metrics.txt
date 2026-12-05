@@ -1,0 +1,6 @@
+Komparasi Model Ekspansi Kosmik (N = 1624 Hubble-Flow SNe Ia)
+Parameter Acuan MCMC: H0 = 73.453, Omega_m = 0.334, M_B = -19.247
+--------------------------------------------------------------------
+Bayesian Lambda-CDM      | RMSE: 0.1630 mag | MAE: 0.1182 mag | Chi2_diag: 711.17
+Gaussian Process (GPR)   | RMSE: 0.1632 mag | MAE: 0.1185 mag | Chi2_diag: 712.46
+XGBoost Regressor        | RMSE: 0.1857 mag | MAE: 0.1299 mag | Chi2_diag: 840.78

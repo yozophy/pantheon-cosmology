@@ -1,0 +1,8 @@
+Rekonstruksi Parameter Deselerasi q(z) (Analitik GP Seikel et al.):
+--------------------------------------------------------------------
+q0 (z=0) GPR (1-sigma)   : -0.488 (+0.037 / -0.036)
+q0 (z=0) Lambda-CDM MCMC : -0.499
+Redshift Transisi z_t GPR: 0.499 (+0.080 / -0.060)
+Redshift Transisi z_t LCDM: 0.586
+--------------------------------------------------------------------
+Bukti Percepatan (q < 0) : Terdeteksi kuat pada z < 0.50
